@@ -4,4 +4,5 @@ PLUTO_PORT=2345; julia -e "import Pluto; Pluto.run(port=$PLUTO_PORT, require_sec
 
 ```zsh
 ~/.julia/dev/Pluto/test/frontend$ PLUTO_PORT=2345 npm run test
+                                  PLUTO_PORT=2345 npm run test -- -t=PlutoAutocomplete
 ```
